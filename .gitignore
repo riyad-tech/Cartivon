@@ -1,0 +1,45 @@
+# Runtime SQLite databases (auto-generated & seeded on first run by db.php)
+superpos.db
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Environment & local configuration overrides
+.env
+.env.*
+config.local.php
+
+# Logs & temporary files
+*.log
+error_log
+tmp/
+temp/
+*.tmp
+*.bak
+
+# Backups & exports
+backups/
+*.sql.gz
+*.zip
+
+# macOS & Windows OS files
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+
+# Editor & IDE directories
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# PHP / Composer (if added later)
+vendor/
+composer.phar
+.phpunit.result.cache
