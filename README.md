@@ -7,24 +7,71 @@
 </p>
 
 <p align="center">
+  <a href="https://riyad-tech.github.io/Cartivon/"><img src="https://img.shields.io/badge/Live%20Demo-Try%20Now%20%E2%86%97-10b981?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo"></a>
   <a href="https://github.com/riyad-tech/Cartivon"><img src="https://img.shields.io/badge/Version-3.1-4f46e5?style=for-the-badge" alt="Version 3.1"></a>
   <a href="https://www.php.net/"><img src="https://img.shields.io/badge/PHP-8.0%2B-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP 8.0+"></a>
   <a href="https://www.sqlite.org/"><img src="https://img.shields.io/badge/Database-SQLite%20%7C%20MySQL%208-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite & MySQL 8"></a>
-  <img src="https://img.shields.io/badge/Dependencies-Zero-10b981?style=for-the-badge" alt="Zero Dependencies">
+  <img src="https://img.shields.io/badge/Dependencies-Zero-0ea5e9?style=for-the-badge" alt="Zero Dependencies">
   <img src="https://img.shields.io/badge/i18n-English%20%7C%20বাংলা-06b6d4?style=for-the-badge" alt="English and Bengali">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-0f172a?style=for-the-badge" alt="MIT License"></a>
 </p>
 
 <p align="center">
+  <a href="https://riyad-tech.github.io/Cartivon/"><strong>🚀 Live Demo</strong></a> &nbsp;•&nbsp;
+  <a href="#-screenshots">Screenshots</a> &nbsp;•&nbsp;
   <a href="#-highlights">Highlights</a> &nbsp;•&nbsp;
   <a href="#-core-modules">Core Modules</a> &nbsp;•&nbsp;
   <a href="#-system-architecture">Architecture</a> &nbsp;•&nbsp;
   <a href="#-quick-start">Quick Start</a> &nbsp;•&nbsp;
   <a href="#-keyboard-shortcuts">Shortcuts</a> &nbsp;•&nbsp;
-  <a href="#-role-based-access-control-rbac">RBAC</a> &nbsp;•&nbsp;
-  <a href="#-api-reference">API</a> &nbsp;•&nbsp;
-  <a href="#-production-deployment">Deployment</a>
+  <a href="#-role-based-access-control-rbac">RBAC</a>
 </p>
+
+> **🚀 Try Cartivon Live:** **[https://riyad-tech.github.io/Cartivon/](https://riyad-tech.github.io/Cartivon/)** — Full interactive browser demo with 1-click **Admin Demo** & **Cashier Demo** login, live POS checkout, promo coupons (`SAVE50`, `SUPER10`), loyalty points, bilingual **English / বাংলা** toggle, and Light / Dark themes (changes persist in `localStorage`).
+
+---
+
+## 📸 Screenshots
+
+### High-Speed POS Terminal (Cart, Loyalty, Promo Coupons & Multi-Payment)
+<p align="center">
+  <img src="assets/screenshots/pos-terminal.png" alt="Cartivon POS Terminal with active cart, loyalty points, SAVE50 coupon, and multi-payment panel" width="100%" />
+</p>
+
+### Executive Dashboard, Bilingual UI, Inventory & Analytics
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/screenshots/dashboard-light.png" alt="Cartivon Executive Dashboard — Light Mode" width="100%" /><br />
+      <sub><strong>Executive Dashboard (Light Mode)</strong> — Real-time KPIs, quick actions &amp; multi-branch switcher</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="assets/screenshots/dashboard-dark.png" alt="Cartivon Executive Dashboard — Dark Mode" width="100%" /><br />
+      <sub><strong>Executive Dashboard (Dark Mode)</strong> — Adaptive dark theme for low-light retail counters</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/screenshots/dashboard-bangla.png" alt="Cartivon Bilingual Bengali UI" width="100%" /><br />
+      <sub><strong>Native বাংলা (Bengali) Localization</strong> — 1-click live language switching across all modules</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="assets/screenshots/products-inventory.png" alt="Cartivon Products and Multi-Branch Stock" width="100%" /><br />
+      <sub><strong>Products &amp; Multi-Branch Stock</strong> — Cross-branch stock visibility, barcode tags &amp; low-stock alerts</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/screenshots/reports-analytics.png" alt="Cartivon Reports and Profit Margin Analytics" width="100%" /><br />
+      <sub><strong>Reports &amp; P&amp;L Analytics</strong> — Daily revenue, COGS, gross/net profit, margin % &amp; CSV export</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="assets/screenshots/login.png" alt="Cartivon Terminal Sign-In" width="100%" /><br />
+      <sub><strong>Clean Terminal Sign-In</strong> — Role-based login with 1-click Live Demo access</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -230,7 +277,8 @@ Enforced server-side in [`api.php`](api.php) on every API request:
 ```text
 Cartivon/
 ├── assets/
-│   └── banner.svg               # Repository hero banner
+│   ├── banner.svg               # Repository hero banner
+│   └── screenshots/             # High-DPI application screenshots
 ├── .github/
 │   ├── ISSUE_TEMPLATE/          # Bug report & feature request templates
 │   └── pull_request_template.md # PR review checklist
